@@ -1,6 +1,5 @@
-
 import React from 'react';
-import { X, Clock, Flame, Star, ChevronRight, Sliders, ShoppingBag, Leaf, Info } from 'lucide-react';
+import { X, Clock, Flame, Star, ChevronRight, Sliders, Leaf, Info } from 'lucide-react';
 import { FoodItem } from '../types';
 
 interface ProductDetailsProps {

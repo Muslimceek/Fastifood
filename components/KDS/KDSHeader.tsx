@@ -1,5 +1,5 @@
 import React from 'react';
-import { Activity, Power } from 'lucide-react';
+import { Power } from 'lucide-react';
 
 interface KDSHeaderProps {
   currentTime: number;
