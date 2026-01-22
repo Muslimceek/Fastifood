@@ -1,0 +1,8 @@
+{
+  "name": "Nebula Eats 2026",
+  "description": "A next-generation food delivery interface featuring Bento Grid layouts, Liquid Glass aesthetics, and AI-driven personalization.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
